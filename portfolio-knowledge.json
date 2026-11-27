@@ -1,0 +1,61 @@
+{
+  "owner": "Gowtham Alasakani",
+  "updated": "2026-11-27",
+  "documents": [
+    {
+      "title": "About Gowtham",
+      "url": "/",
+      "text": "Gowtham Alasakani is a cloud and data engineer based in Florence, Kentucky. His portfolio focuses on reliable data workflows, cloud infrastructure, DevOps, deployment and useful web experiences. His work includes AWS data engineering, Python and SQL, ETL/ELT pipelines, production monitoring, the CafeTurf web application and AgroAI plant disease classification."
+    },
+    {
+      "title": "Featured projects",
+      "url": "/work.html",
+      "text": "Gowtham\u2019s featured projects include CafeTurf, a web application connecting cafe browsing, turf bookings and cricket scores, and AgroAI plant disease detection, connecting image preparation, trained classifiers, an inference API and a browser interface. The project pages explain the workflows and engineering focus. Screenshots and model scores are not evidence of completed payments or validated field accuracy."
+    },
+    {
+      "title": "CafeTurf project",
+      "url": "/work.html#cafeturf",
+      "text": "CafeTurf is a club web application for browsing cafe items, choosing pickup or delivery, selecting turf slots, following cricket scores, reviews, offers and order history. Search, categories and favourites help visitors find menu items. Turf booking shows pitch details, capacity, surface, hourly price and a booking summary. Checkout is a demo payment flow with no real charge."
+    },
+    {
+      "title": "AgroAI leaf classification",
+      "url": "/work.html#plant-disease",
+      "text": "AgroAI connects plant image preprocessing, CNN development, augmentation, evaluation and a web interface for ranked predictions. The research toolkit includes Python, TensorFlow, OpenCV, Pandas and NumPy. The live application supports tomato, potato and bell pepper leaf photos across 15 model classes, with private photo processing, model scores and browser-local result history. Model scores are not a confirmed diagnosis or a validated field-accuracy claim. The research repository also includes classical classifier assets; the optional classical pipeline is not configured on the live deployment."
+    },
+    {
+      "title": "AWS engineering at Astir",
+      "url": "/experience.html",
+      "text": "The portfolio lists an AWS Data Engineer role at Astir IT Solution\u2019s, October 2025\u2013Present, Naperville, Illinois. Work includes ingestion and transformation with Python, PySpark, SparkSQL, S3, Databricks, Snowflake, dbt and Airbyte; Prefect workflows with schedules, retries and recovery; Terraform, Docker, GitHub Actions and AWS CodePipeline/CodeBuild/CodeDeploy/EKS; IAM, Secrets Manager and CloudWatch; and event-driven workflows using Lambda, SQS, SNS, EventBridge and Step Functions."
+    },
+    {
+      "title": "Data engineering at Indegene",
+      "url": "/experience.html",
+      "text": "The portfolio lists a Data Engineer role at Indegene, June 2023\u2013July 2024, Bengaluru, India. Work includes ETL/ELT with Dataiku, Python, SQL and Snowflake, advanced SQL joins/CTEs/window functions, automated validation and reconciliation, governance/metadata standards, delivery coordination across onshore/offshore teams, profiling and process improvement."
+    },
+    {
+      "title": "Analytics at Precision Medicine Group",
+      "url": "/experience.html",
+      "text": "The portfolio lists a Data Analyst role at Precision Medicine Group, October 2022\u2013June 2023, Pune, India. Work includes SQL/Python analysis, Pandas and NumPy, operational exception investigation, quality checks and reconciliation, reporting automation, cross-functional testing, SOP documentation and client delivery coordination."
+    },
+    {
+      "title": "Education and certification",
+      "url": "/experience.html",
+      "text": "Gowtham\u2019s public portfolio lists a Master of Science in Applied Computer Science at Northwest Missouri State University, August 2024\u2013December 2025, Maryville, Missouri; a Bachelor of Technology in Computer Science and Engineering at GITAM University, September 2020\u2013May 2024, India; and a DATAIKU Core Designer Certificate. His university plant disease project covers CNNs, image preparation, augmentation and evaluation."
+    },
+    {
+      "title": "Technical skills",
+      "url": "/skills.html",
+      "text": "Gowtham\u2019s listed skills include Python, SQL, PySpark, SparkSQL, Pandas, NumPy, SQLAlchemy and Jupyter; Dataiku, Snowflake, Snowpark, Databricks, Spark, dbt and Airbyte; Prefect orchestration; AWS and Azure; Terraform, Docker, Git, GitHub Actions and Jenkins; MySQL, PostgreSQL, SQL Server and Oracle; Excel and Power BI; TensorFlow, OpenCV, scikit-learn and CNNs. His skills page explains how these tools relate to his work."
+    },
+    {
+      "title": "Data quality and production reliability",
+      "url": "/skills.html",
+      "text": "Gowtham\u2019s portfolio describes validation for schema changes, missing records, duplicates, invalid values and reconciliation using Python, PySpark, SQL and dbt tests. Governance covers metadata, lineage, catalogs, standards and operational controls. Reliability work includes Prefect retries/recovery, CloudWatch metrics, alarms and logging, incident/defect/SLA tracking, UAT, SOP compliance and documentation. Security tools include IAM, Secrets Manager and S3 controls."
+    },
+    {
+      "title": "Contact Gowtham",
+      "url": "/contact.html",
+      "text": "To get in touch, email Gowthamalasakani20@gmail.com or visit his GitHub profile, gowthamalasakaniS574661. Gowtham is based in Florence, Kentucky and welcomes cloud, DevOps, deployment, data engineering and project conversations. Recruiters should include the role title, company, location or remote arrangement, technologies and job description. His resume can be viewed, printed or downloaded from the site. Current availability, compensation and visa details are not confirmed in the public portfolio; contact him directly."
+    }
+  ]
+}
